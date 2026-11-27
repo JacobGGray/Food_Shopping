@@ -9,10 +9,10 @@ $connection -> setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 $sql = "CREATE DATABASE IF NOT EXISTS $databasename";
 $connection -> exec($sql);
 
-echo "Database $databasename created succesfully";
+echo "Database $databasename created succesfully<br>";
 
-$sql = "USE $databasename"
+$sql = "USE $databasename";
 $connection -> exec($sql);
 
-echo "Using database $databasename"
+echo "Using database $databasename<br>";
 ?>
