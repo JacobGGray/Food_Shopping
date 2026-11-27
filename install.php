@@ -30,6 +30,6 @@ $statement = $connection -> prepare("
         Username VARCHAR(20) NOT NULL
     );
 ");
-$stmt -> execute();
+$statement -> execute();
 echo "Table users made<br>";
 ?>
