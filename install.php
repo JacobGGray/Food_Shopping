@@ -31,5 +31,6 @@ $statement = $connection -> prepare("
     );
 ");
 $statement -> execute();
+
 echo "Table users made<br>";
 ?>
