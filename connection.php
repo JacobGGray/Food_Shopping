@@ -10,6 +10,6 @@ try {
     echo "Connected to database<br>";
 }
 catch (PDOException $error) {
-    echo "Connection failed:" . $error -> getMessage() . "<br>"
+    echo "Connection failed:" . $error -> getMessage() . "<br>";
 }
 ?>
