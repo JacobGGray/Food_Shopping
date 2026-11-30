@@ -9,7 +9,7 @@ $roles = [
 $role = $roles[$_POST["role"]];
 
 # CREATE UNIQUE USERNAME
-$baseusername = strtolower(substr($_POST["surname"], 0, 4) . "." . substr($_POST["forename"], 0, 1) . substr($_POST["surname"], 0, 1));
+$baseusername = strtolower(substr($_POST["surname"], 0, 5) . "." . substr($_POST["forename"], 0, 1) . substr($_POST["surname"], 0, 1));
 $ending = 0;
 
 $statement = $connection -> prepare("
