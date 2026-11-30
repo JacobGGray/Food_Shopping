@@ -10,7 +10,7 @@
             Forename: <input type="text" name="forename"><br>
             Surname: <input type="text" name="surname"><br> 
             House: <input type="text" name="house"><br>
-            Year Group: <input type="number" name="yeargroup"><br>
+            Year Group: <input type="number" name="year"><br>
             Balance: <input type="number" name="balance"><br>
             Password: <input type="password" name="password"><br>
             Role: 
