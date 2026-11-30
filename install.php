@@ -31,6 +31,42 @@ $statement = $connection -> prepare("
     );
 ");
 $statement -> execute();
-
 echo "Table users made<br>";
+
+$statement = $connection -> prepare("
+    DROP TABLE IF EXISTS tblfood;
+    CREATE TABLE tblfood(
+        FoodID INT(4) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+        Name VARCHAR(40) NOT NULL,
+        Description VARCHAR(200) NOT NULL,
+        Category VARCHAR(20) NOT NULL,
+        Price DECIMAL(15, 2) NOT NULL
+    );
+");
+$statement -> execute();
+echo "Table food made<br>";
+
+$statement = $connection -> prepare("
+    DROP TABLE IF EXISTS tblorder;
+    CREATE TABLE tblorder(
+        OrderID INT(4) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+        StudentID INT(4) NOT NULL,
+        DatePlaced DATETIME NOT NULL,
+        Status VARCHAR(20) NOT NULL
+    );
+");
+$statement -> execute();
+echo "Table order made<br>";
+
+$statement = $connection -> prepare("
+    DROP TABLE IF EXISTS tblbasket;
+    CREATE TABLE tblbasket(
+        OrderID INT(4) NOT NULL,
+        FoodID INT(4) NOT NULL,
+        Quantity INT(2) NOT NULL DEFAULT 1,
+        PRIMARY KEY(OrderID, FoodID)
+    );
+");
+$statement -> execute();
+echo "Table basket made<br>";
 ?>
